@@ -1,0 +1,6 @@
+﻿model,average_precision_pct,auroc_pct,precision_pct,recall_pct,f1_pct,false_positive_rate_pct
+Baseline MLP,93.1228,96.2393,88.3745,76.2381,81.4739,5.0296
+순차 GRU,92.5854,94.4471,81.1946,84.8533,82.7534,9.7108
+FJ-β,83.1621,94.3684,79.2807,86.4338,82.5246,10.6379
+Self-history gap,94.6607,97.0782,92.4754,74.0090,81.5584,3.3546
+Neighbor-history gap,93.8031,96.5604,90.2662,76.2168,81.8959,4.5120

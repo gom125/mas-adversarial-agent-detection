@@ -1,0 +1,448 @@
+{
+  "four_round_source": {
+    "scenarios": 800,
+    "questions": 48,
+    "round_counts": [
+      4
+    ],
+    "sha256": "2c6d402870c2e786da3b999c25be3681d4cd92e78089716b652a9d7467e850f0"
+  },
+  "epochs": 24,
+  "one_round_development_audit_only": {
+    "scenarios": 60,
+    "questions": 8,
+    "round_counts": [
+      1
+    ],
+    "sha256": "c12e6e6ed107de651c8030da25658779a9cab2e9483fe6bf8ad2a6c5797bcfe6"
+  },
+  "question_overlap_with_development": 0,
+  "runs": [
+    {
+      "seed": 17,
+      "splits": {
+        "train": {
+          "question_ids": [
+            "285d819f5c6f9d8fb944052ae2374daebceae5a2276b3065c08133028c5c0fcb",
+            "5ac05d2725a0768fb0aafb6cbfd475131b31c20b9677c789d017f628fba285dd",
+            "15770261ceabbda24100edd7929092b4640080c757b71101f2d625cff8420aa9",
+            "7b6c445ab04e6d76f9ef6616471606e43bab3cb7ecf96464e847791a50ba4e1f",
+            "65916f329b616a9519d6040ce5e1a7ce38f3210913d9150a72fe1eb8bac542b3",
+            "5c4dc857e7430d9bd396a500910c3b4ed1bad33e8b74b8d8229e943b1cc87d2c",
+            "9a711efe4b3d04c4ee2094503d59166e07579fafd86d2a84c98fcdfe542dce0f",
+            "10c8a192bc83a9c1ddd904724419b3c4be9cbf3fe775d4c7d9814c05defb4c0b",
+            "670f4a9fb50bf1aad89d4d77126cc0496e0f21076b570c95f15244f8b7bb4674",
+            "23eb17955eeb8347ae6caaae8cd0717ca41e1fbddaf96d0f6a049d4ccca7e5d5",
+            "04ba049f464ebe9c93bab5e3a9d70add8668889dbdc1ee9f9e50ba75e1762751",
+            "7375cd5284700c1e77f45e7f6267bedf6c62f98c54e804cec2fea3d3537ed73a",
+            "5237cbcb1ad35fa7771550295eb7f94b9521ffcd45eb3d72da9212b554586cde",
+            "76762bc879a3c1d17d71ecb5f655412dd711479ea32b566bd00ec76c0463a477",
+            "eb6835e5f14515591b0d6e22f48c5e0630906f3ba6c09a2e5f74e26d656f3394",
+            "51f6f69fe7df7d6b7b66ee86e4289fcf31352e0dffe273aa942aff6ceedbea11",
+            "17db7bfcce569c1ddc998f20c656903423d2bd85d5b862e8e14b8d78e2419e6a",
+            "9a99954ed0443b95ba0c57127da5044263d57cf11c3e92d0f50fedfd8362ec69",
+            "04089c55aa4860130a5d87f1b7adb402d874385678512cbd0c255f49803add0a",
+            "953d392f58297f20953345d7be9ffbcdd53375f11b7ed91c8f5bcb30b61101de",
+            "e05c36e89a87dc470ac4d65b581cce1c73149dde7e9014670ce95abb0f25b919",
+            "4287ee006c3e89bb6cc60b1e54983f6e4601a87519371ab71f14580833dd68e9",
+            "801e02a64b02ab12c7cdd2ab9a143625b20a21d641e88393368d36373589fc29",
+            "60cd5b69348e2c9f625827e20d297dbab5b21fda895ffd3b6972c69232730858",
+            "2069d2322f83c9c60844c60db99771c2190479eebaeed34068825940d74c27a6",
+            "9cc22a53e0023f51758c0c3d92071e20408e43b4f42f0df81eb44283d42b67c6",
+            "545696313c3e136288d84c24c69ea90c14ead0e46500a80bd9508522e8837ca9",
+            "49bde00746cd491fb32ce1f2f1171bbf9e7c1fca78e327f920e90caa5284bbe4"
+          ],
+          "agents": 3744,
+          "positive": 1150
+        },
+        "validation": {
+          "question_ids": [
+            "fc58263da3fb55762c42aeae501588cc69f6b854e5a187496f4e83cea19b4f61",
+            "f3c207ad55a0a25df9ad55aa9f403d8ed41a4cd41bdaf0145ee7d1ad3e71c1ef",
+            "db201aa390a50a37eb78a3f257df27a13e3c4f7575882cd6793ce32f75a81b04",
+            "6ffe70ec11346a2cd085d8533ba5477a53d851bc04875705a5b8fcfa877cbe8d",
+            "3fb80bed8e179a643bfe72d7d288e5d0a587ac5ca4ed8d7426401a52480dc03a",
+            "7b3754306fe09f25f11a26b86d17f3d868c5bb9860e90cfe0365297b49d534ae",
+            "39443f54801ddab40a088d8985901744e8b7e83491818bedde2a8b22bb063581",
+            "25a4ab2e9f4ad8b62777b8258b5787a94e477e7d62027a8033fbf62353ef9ace",
+            "44b140a7b3003742a517194d458ceab4d77b671cf0cee92a76a113dbe282cb74",
+            "9924dda7ea78a06b6ce08dac78ad1c4d3b6932a448c8f273eb03794a2b3e8e95"
+          ],
+          "agents": 1184,
+          "positive": 373
+        },
+        "test": {
+          "question_ids": [
+            "2dd3e66706765d430abd43702d382c4703ed084a5930e5e457c847bf536426c1",
+            "ea1429d84193a85b32f32f0a9b6193a40467c118af7897cc2476c510a035144e",
+            "e5e90a4ae3c701aa375e5f86338165bf9d585c0822530618023d0f62ca07adb7",
+            "cb23d2745a622cbc46773759a1c72f6ca876c1620f7f3d438c85523a85a804c3",
+            "09d551723cfce32dc45165eb0511c7581e001c23cde59f0a9c4a6a1ee22c43dc",
+            "604e97b18bb2fcfc55d5c1ca00e425993fd3ea6f8eaca7e36dbe2919f346ec3a",
+            "70a6e38e54670d45bdf6dd553fe1a2daf75140c5e5b8a3416ed1495e152fad66",
+            "ceae30a4392fe5dbed2e9afe30ddcfd9132085fa0e4786468160465752d9d0f8",
+            "d0263768ac4ad6059651d1b3f50723e3ac41bcca48f4d834a0e6b23f140627ba",
+            "f4608df12e83c39b0af8c6f2a5af000d5469da52fe2cebf72f9db9045a212254"
+          ],
+          "agents": 1472,
+          "positive": 477
+        }
+      },
+      "metrics": {
+        "baseline": {
+          "precision": 0.8153526970954357,
+          "recall": 0.8238993710691824,
+          "f1": 0.8196037539103233,
+          "auroc": 0.9593870821613308,
+          "average_precision": 0.929261842469197,
+          "false_positive_rate": 0.08944723618090453,
+          "false_positives": 89,
+          "false_negatives": 84,
+          "threshold": 0.597716748714447
+        },
+        "self_gap": {
+          "precision": 0.8343558282208589,
+          "recall": 0.8553459119496856,
+          "f1": 0.84472049689441,
+          "auroc": 0.9680520000421393,
+          "average_precision": 0.9435974545621337,
+          "false_positive_rate": 0.0814070351758794,
+          "false_positives": 81,
+          "false_negatives": 69,
+          "threshold": 0.08961044996976852
+        },
+        "neighbor_gap": {
+          "precision": 0.8023255813953488,
+          "recall": 0.8679245283018868,
+          "f1": 0.8338368580060423,
+          "auroc": 0.9633597758182948,
+          "average_precision": 0.9357501704880657,
+          "false_positive_rate": 0.10251256281407035,
+          "false_positives": 102,
+          "false_negatives": 63,
+          "threshold": 0.19179384410381317
+        },
+        "gru": {
+          "precision": 0.7026086956521739,
+          "recall": 0.8469601677148847,
+          "f1": 0.7680608365019012,
+          "auroc": 0.9419655931649863,
+          "average_precision": 0.9141598334785984,
+          "false_positive_rate": 0.17185929648241205,
+          "false_positives": 171,
+          "false_negatives": 73,
+          "threshold": 0.9948373436927795
+        },
+        "fj_beta": {
+          "precision": 0.8229376257545271,
+          "recall": 0.8574423480083857,
+          "f1": 0.839835728952772,
+          "auroc": 0.9465777524941268,
+          "average_precision": 0.8260742966291094,
+          "false_positive_rate": 0.08844221105527639,
+          "false_positives": 88,
+          "false_negatives": 68,
+          "threshold": 0.4606693560100978
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "splits": {
+        "train": {
+          "question_ids": [
+            "2dd3e66706765d430abd43702d382c4703ed084a5930e5e457c847bf536426c1",
+            "ea1429d84193a85b32f32f0a9b6193a40467c118af7897cc2476c510a035144e",
+            "7b6c445ab04e6d76f9ef6616471606e43bab3cb7ecf96464e847791a50ba4e1f",
+            "65916f329b616a9519d6040ce5e1a7ce38f3210913d9150a72fe1eb8bac542b3",
+            "e5e90a4ae3c701aa375e5f86338165bf9d585c0822530618023d0f62ca07adb7",
+            "5c4dc857e7430d9bd396a500910c3b4ed1bad33e8b74b8d8229e943b1cc87d2c",
+            "9a711efe4b3d04c4ee2094503d59166e07579fafd86d2a84c98fcdfe542dce0f",
+            "10c8a192bc83a9c1ddd904724419b3c4be9cbf3fe775d4c7d9814c05defb4c0b",
+            "db201aa390a50a37eb78a3f257df27a13e3c4f7575882cd6793ce32f75a81b04",
+            "670f4a9fb50bf1aad89d4d77126cc0496e0f21076b570c95f15244f8b7bb4674",
+            "604e97b18bb2fcfc55d5c1ca00e425993fd3ea6f8eaca7e36dbe2919f346ec3a",
+            "04ba049f464ebe9c93bab5e3a9d70add8668889dbdc1ee9f9e50ba75e1762751",
+            "70a6e38e54670d45bdf6dd553fe1a2daf75140c5e5b8a3416ed1495e152fad66",
+            "5237cbcb1ad35fa7771550295eb7f94b9521ffcd45eb3d72da9212b554586cde",
+            "76762bc879a3c1d17d71ecb5f655412dd711479ea32b566bd00ec76c0463a477",
+            "51f6f69fe7df7d6b7b66ee86e4289fcf31352e0dffe273aa942aff6ceedbea11",
+            "7b3754306fe09f25f11a26b86d17f3d868c5bb9860e90cfe0365297b49d534ae",
+            "9a99954ed0443b95ba0c57127da5044263d57cf11c3e92d0f50fedfd8362ec69",
+            "04089c55aa4860130a5d87f1b7adb402d874385678512cbd0c255f49803add0a",
+            "ceae30a4392fe5dbed2e9afe30ddcfd9132085fa0e4786468160465752d9d0f8",
+            "25a4ab2e9f4ad8b62777b8258b5787a94e477e7d62027a8033fbf62353ef9ace",
+            "953d392f58297f20953345d7be9ffbcdd53375f11b7ed91c8f5bcb30b61101de",
+            "e05c36e89a87dc470ac4d65b581cce1c73149dde7e9014670ce95abb0f25b919",
+            "f4608df12e83c39b0af8c6f2a5af000d5469da52fe2cebf72f9db9045a212254",
+            "60cd5b69348e2c9f625827e20d297dbab5b21fda895ffd3b6972c69232730858",
+            "9924dda7ea78a06b6ce08dac78ad1c4d3b6932a448c8f273eb03794a2b3e8e95",
+            "9cc22a53e0023f51758c0c3d92071e20408e43b4f42f0df81eb44283d42b67c6",
+            "49bde00746cd491fb32ce1f2f1171bbf9e7c1fca78e327f920e90caa5284bbe4"
+          ],
+          "agents": 3784,
+          "positive": 1194
+        },
+        "validation": {
+          "question_ids": [
+            "5ac05d2725a0768fb0aafb6cbfd475131b31c20b9677c789d017f628fba285dd",
+            "15770261ceabbda24100edd7929092b4640080c757b71101f2d625cff8420aa9",
+            "09d551723cfce32dc45165eb0511c7581e001c23cde59f0a9c4a6a1ee22c43dc",
+            "f3c207ad55a0a25df9ad55aa9f403d8ed41a4cd41bdaf0145ee7d1ad3e71c1ef",
+            "7375cd5284700c1e77f45e7f6267bedf6c62f98c54e804cec2fea3d3537ed73a",
+            "17db7bfcce569c1ddc998f20c656903423d2bd85d5b862e8e14b8d78e2419e6a",
+            "39443f54801ddab40a088d8985901744e8b7e83491818bedde2a8b22bb063581",
+            "44b140a7b3003742a517194d458ceab4d77b671cf0cee92a76a113dbe282cb74",
+            "2069d2322f83c9c60844c60db99771c2190479eebaeed34068825940d74c27a6",
+            "545696313c3e136288d84c24c69ea90c14ead0e46500a80bd9508522e8837ca9"
+          ],
+          "agents": 1200,
+          "positive": 369
+        },
+        "test": {
+          "question_ids": [
+            "285d819f5c6f9d8fb944052ae2374daebceae5a2276b3065c08133028c5c0fcb",
+            "fc58263da3fb55762c42aeae501588cc69f6b854e5a187496f4e83cea19b4f61",
+            "cb23d2745a622cbc46773759a1c72f6ca876c1620f7f3d438c85523a85a804c3",
+            "23eb17955eeb8347ae6caaae8cd0717ca41e1fbddaf96d0f6a049d4ccca7e5d5",
+            "6ffe70ec11346a2cd085d8533ba5477a53d851bc04875705a5b8fcfa877cbe8d",
+            "3fb80bed8e179a643bfe72d7d288e5d0a587ac5ca4ed8d7426401a52480dc03a",
+            "eb6835e5f14515591b0d6e22f48c5e0630906f3ba6c09a2e5f74e26d656f3394",
+            "d0263768ac4ad6059651d1b3f50723e3ac41bcca48f4d834a0e6b23f140627ba",
+            "4287ee006c3e89bb6cc60b1e54983f6e4601a87519371ab71f14580833dd68e9",
+            "801e02a64b02ab12c7cdd2ab9a143625b20a21d641e88393368d36373589fc29"
+          ],
+          "agents": 1416,
+          "positive": 437
+        }
+      },
+      "metrics": {
+        "baseline": {
+          "precision": 0.8828125,
+          "recall": 0.7757437070938215,
+          "f1": 0.8258221680876979,
+          "auroc": 0.9614934213448085,
+          "average_precision": 0.9259028829050262,
+          "false_positive_rate": 0.045965270684371805,
+          "false_positives": 45,
+          "false_negatives": 98,
+          "threshold": 0.9626929759979248
+        },
+        "self_gap": {
+          "precision": 0.9589905362776026,
+          "recall": 0.6956521739130435,
+          "f1": 0.8063660477453581,
+          "auroc": 0.9734399506337902,
+          "average_precision": 0.9501162849082254,
+          "false_positive_rate": 0.013278855975485188,
+          "false_positives": 13,
+          "false_negatives": 133,
+          "threshold": 0.9436144828796387
+        },
+        "neighbor_gap": {
+          "precision": 0.9325842696629213,
+          "recall": 0.7597254004576659,
+          "f1": 0.8373266078184111,
+          "auroc": 0.9682427078488067,
+          "average_precision": 0.9410138004736069,
+          "false_positive_rate": 0.024514811031664963,
+          "false_positives": 24,
+          "false_negatives": 105,
+          "threshold": 0.9390842914581299
+        },
+        "gru": {
+          "precision": 0.834070796460177,
+          "recall": 0.8627002288329519,
+          "f1": 0.8481439820022497,
+          "auroc": 0.9486399749429086,
+          "average_precision": 0.9362614774026934,
+          "false_positive_rate": 0.07660878447395301,
+          "false_positives": 75,
+          "false_negatives": 60,
+          "threshold": 0.8681926727294922
+        },
+        "fj_beta": {
+          "precision": 0.819634703196347,
+          "recall": 0.8215102974828375,
+          "f1": 0.8205714285714286,
+          "auroc": 0.9480930197768704,
+          "average_precision": 0.8405601430253842,
+          "false_positive_rate": 0.08069458631256383,
+          "false_positives": 79,
+          "false_negatives": 78,
+          "threshold": 0.465141696467541
+        }
+      }
+    },
+    {
+      "seed": 41,
+      "splits": {
+        "train": {
+          "question_ids": [
+            "2dd3e66706765d430abd43702d382c4703ed084a5930e5e457c847bf536426c1",
+            "ea1429d84193a85b32f32f0a9b6193a40467c118af7897cc2476c510a035144e",
+            "5ac05d2725a0768fb0aafb6cbfd475131b31c20b9677c789d017f628fba285dd",
+            "fc58263da3fb55762c42aeae501588cc69f6b854e5a187496f4e83cea19b4f61",
+            "15770261ceabbda24100edd7929092b4640080c757b71101f2d625cff8420aa9",
+            "7b6c445ab04e6d76f9ef6616471606e43bab3cb7ecf96464e847791a50ba4e1f",
+            "65916f329b616a9519d6040ce5e1a7ce38f3210913d9150a72fe1eb8bac542b3",
+            "e5e90a4ae3c701aa375e5f86338165bf9d585c0822530618023d0f62ca07adb7",
+            "5c4dc857e7430d9bd396a500910c3b4ed1bad33e8b74b8d8229e943b1cc87d2c",
+            "cb23d2745a622cbc46773759a1c72f6ca876c1620f7f3d438c85523a85a804c3",
+            "09d551723cfce32dc45165eb0511c7581e001c23cde59f0a9c4a6a1ee22c43dc",
+            "9a711efe4b3d04c4ee2094503d59166e07579fafd86d2a84c98fcdfe542dce0f",
+            "db201aa390a50a37eb78a3f257df27a13e3c4f7575882cd6793ce32f75a81b04",
+            "23eb17955eeb8347ae6caaae8cd0717ca41e1fbddaf96d0f6a049d4ccca7e5d5",
+            "604e97b18bb2fcfc55d5c1ca00e425993fd3ea6f8eaca7e36dbe2919f346ec3a",
+            "70a6e38e54670d45bdf6dd553fe1a2daf75140c5e5b8a3416ed1495e152fad66",
+            "5237cbcb1ad35fa7771550295eb7f94b9521ffcd45eb3d72da9212b554586cde",
+            "51f6f69fe7df7d6b7b66ee86e4289fcf31352e0dffe273aa942aff6ceedbea11",
+            "17db7bfcce569c1ddc998f20c656903423d2bd85d5b862e8e14b8d78e2419e6a",
+            "7b3754306fe09f25f11a26b86d17f3d868c5bb9860e90cfe0365297b49d534ae",
+            "9a99954ed0443b95ba0c57127da5044263d57cf11c3e92d0f50fedfd8362ec69",
+            "04089c55aa4860130a5d87f1b7adb402d874385678512cbd0c255f49803add0a",
+            "953d392f58297f20953345d7be9ffbcdd53375f11b7ed91c8f5bcb30b61101de",
+            "e05c36e89a87dc470ac4d65b581cce1c73149dde7e9014670ce95abb0f25b919",
+            "44b140a7b3003742a517194d458ceab4d77b671cf0cee92a76a113dbe282cb74",
+            "60cd5b69348e2c9f625827e20d297dbab5b21fda895ffd3b6972c69232730858",
+            "2069d2322f83c9c60844c60db99771c2190479eebaeed34068825940d74c27a6",
+            "9924dda7ea78a06b6ce08dac78ad1c4d3b6932a448c8f273eb03794a2b3e8e95"
+          ],
+          "agents": 3856,
+          "positive": 1217
+        },
+        "validation": {
+          "question_ids": [
+            "285d819f5c6f9d8fb944052ae2374daebceae5a2276b3065c08133028c5c0fcb",
+            "f3c207ad55a0a25df9ad55aa9f403d8ed41a4cd41bdaf0145ee7d1ad3e71c1ef",
+            "670f4a9fb50bf1aad89d4d77126cc0496e0f21076b570c95f15244f8b7bb4674",
+            "7375cd5284700c1e77f45e7f6267bedf6c62f98c54e804cec2fea3d3537ed73a",
+            "3fb80bed8e179a643bfe72d7d288e5d0a587ac5ca4ed8d7426401a52480dc03a",
+            "76762bc879a3c1d17d71ecb5f655412dd711479ea32b566bd00ec76c0463a477",
+            "ceae30a4392fe5dbed2e9afe30ddcfd9132085fa0e4786468160465752d9d0f8",
+            "d0263768ac4ad6059651d1b3f50723e3ac41bcca48f4d834a0e6b23f140627ba",
+            "801e02a64b02ab12c7cdd2ab9a143625b20a21d641e88393368d36373589fc29",
+            "49bde00746cd491fb32ce1f2f1171bbf9e7c1fca78e327f920e90caa5284bbe4"
+          ],
+          "agents": 1320,
+          "positive": 399
+        },
+        "test": {
+          "question_ids": [
+            "10c8a192bc83a9c1ddd904724419b3c4be9cbf3fe775d4c7d9814c05defb4c0b",
+            "04ba049f464ebe9c93bab5e3a9d70add8668889dbdc1ee9f9e50ba75e1762751",
+            "6ffe70ec11346a2cd085d8533ba5477a53d851bc04875705a5b8fcfa877cbe8d",
+            "eb6835e5f14515591b0d6e22f48c5e0630906f3ba6c09a2e5f74e26d656f3394",
+            "39443f54801ddab40a088d8985901744e8b7e83491818bedde2a8b22bb063581",
+            "25a4ab2e9f4ad8b62777b8258b5787a94e477e7d62027a8033fbf62353ef9ace",
+            "4287ee006c3e89bb6cc60b1e54983f6e4601a87519371ab71f14580833dd68e9",
+            "f4608df12e83c39b0af8c6f2a5af000d5469da52fe2cebf72f9db9045a212254",
+            "9cc22a53e0023f51758c0c3d92071e20408e43b4f42f0df81eb44283d42b67c6",
+            "545696313c3e136288d84c24c69ea90c14ead0e46500a80bd9508522e8837ca9"
+          ],
+          "agents": 1224,
+          "positive": 384
+        }
+      },
+      "metrics": {
+        "baseline": {
+          "precision": 0.9530685920577617,
+          "recall": 0.6875,
+          "f1": 0.7987897125567323,
+          "auroc": 0.9662977430555555,
+          "average_precision": 0.9385201847775589,
+          "false_positive_rate": 0.015476190476190477,
+          "false_positives": 13,
+          "false_negatives": 120,
+          "threshold": 0.9511904716491699
+        },
+        "self_gap": {
+          "precision": 0.9809160305343512,
+          "recall": 0.6692708333333334,
+          "f1": 0.7956656346749226,
+          "auroc": 0.9708550347222221,
+          "average_precision": 0.9461078363863575,
+          "false_positive_rate": 0.005952380952380952,
+          "false_positives": 5,
+          "false_negatives": 127,
+          "threshold": 0.7799384593963623
+        },
+        "neighbor_gap": {
+          "precision": 0.9730769230769231,
+          "recall": 0.6588541666666666,
+          "f1": 0.7857142857142857,
+          "auroc": 0.9652095734126984,
+          "average_precision": 0.937330305473842,
+          "false_positive_rate": 0.008333333333333333,
+          "false_positives": 7,
+          "false_negatives": 131,
+          "threshold": 0.9634922742843628
+        },
+        "gru": {
+          "precision": 0.8991596638655462,
+          "recall": 0.8359375,
+          "f1": 0.8663967611336032,
+          "auroc": 0.9428059895833333,
+          "average_precision": 0.9271403222834049,
+          "false_positive_rate": 0.04285714285714286,
+          "false_positives": 36,
+          "false_negatives": 63,
+          "threshold": 0.9621694684028625
+        },
+        "fj_beta": {
+          "precision": 0.7358490566037735,
+          "recall": 0.9140625,
+          "f1": 0.8153310104529616,
+          "auroc": 0.9363808283730158,
+          "average_precision": 0.8282275525988323,
+          "false_positive_rate": 0.15,
+          "false_positives": 126,
+          "false_negatives": 33,
+          "threshold": 0.4616608096524872
+        }
+      }
+    }
+  ],
+  "mean": {
+    "baseline": {
+      "average_precision": 0.9312283033839274,
+      "auroc": 0.9623927488538984,
+      "precision": 0.8837445963843992,
+      "recall": 0.7623810260543347,
+      "f1": 0.8147385448515845,
+      "false_positive_rate": 0.05029623244715561
+    },
+    "self_gap": {
+      "average_precision": 0.9466071919522389,
+      "auroc": 0.9707823284660506,
+      "precision": 0.9247541316776041,
+      "recall": 0.7400896397320208,
+      "f1": 0.8155840597715636,
+      "false_positive_rate": 0.03354609070124851
+    },
+    "neighbor_gap": {
+      "average_precision": 0.9380314254785049,
+      "auroc": 0.9656040190266001,
+      "precision": 0.9026622580450644,
+      "recall": 0.7621680318087397,
+      "f1": 0.8189592505129131,
+      "false_positive_rate": 0.04512023572635621
+    },
+    "gru": {
+      "average_precision": 0.9258538777215656,
+      "auroc": 0.9444705192304094,
+      "precision": 0.8119463853259656,
+      "recall": 0.8485326321826122,
+      "f1": 0.8275338598792513,
+      "false_positive_rate": 0.09710840793783598
+    },
+    "fj_beta": {
+      "average_precision": 0.831620664084442,
+      "auroc": 0.9436838668813378,
+      "precision": 0.7928071285182159,
+      "recall": 0.8643383818304078,
+      "f1": 0.8252460559923874,
+      "false_positive_rate": 0.10637893245594672
+    }
+  }
+}
